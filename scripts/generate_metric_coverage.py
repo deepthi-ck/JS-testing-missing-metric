@@ -144,15 +144,15 @@ def evid(tool):
 
 def main():
     metrics = json.loads(CATALOG.read_text(encoding="utf-8"))["metrics"]
-    if len(metrics) != 103:
-        raise SystemExit("expected 103 metrics, got %s" % len(metrics))
+    if len(metrics) != 99:
+        raise SystemExit("expected 99 metrics, got %s" % len(metrics))
     lines = [
         "# Metric coverage mapping",
         "",
         "Source: `Testable_Strategy_Metrics_Mapping_v0.2.xlsx` White Box sheet, **JavaScript Primary** column (verbatim).",
         "Versions: `Testable_Language_Version_Matrix_Verbatim_Fixed.xlsx` JavaScript / Node.js Supported Version column.",
         "",
-        "Total mapped metrics: **103**.",
+        "Total mapped metrics: **99** (4 named metrics omitted: Access Control Verification, Supply Chain Security, Regulatory Alignment, Exploit Surface Identification).",
         "",
         "Scores are **not** hard-coded. PASS/FAIL comes only from Testable after a genuine execution.",
         "",

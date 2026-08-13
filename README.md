@@ -1,17 +1,17 @@
-# JS-Testing
+# JS-testing-missing-metric
 
-Task / project management service (Node.js, native `http`, CommonJS, in-memory store, Mocha, ESLint) built to validate Testable’s **JavaScript** language support, the **103 white-box metrics** in `Testable_Strategy_Metrics_Mapping_v0.2.xlsx`, the nine JavaScript / Node.js rows in `Testable_Language_Version_Matrix_Verbatim_Fixed.xlsx`, and Confidence Engine categories after a genuine Testable run.
+Task / project management service (Node.js, native `http`, CommonJS, in-memory store, Mocha, ESLint) built to validate Testable’s **JavaScript** language support, the white-box metrics (103 minus Access Control Verification, Supply Chain Security, Regulatory Alignment, and Exploit Surface Identification) in `Testable_Strategy_Metrics_Mapping_v0.2.xlsx`, the nine JavaScript / Node.js rows in `Testable_Language_Version_Matrix_Verbatim_Fixed.xlsx`, and Confidence Engine categories after a genuine Testable run.
 
-GitHub: [https://github.com/deepthi-ck/JS-Testing](https://github.com/deepthi-ck/JS-Testing)
+GitHub: [https://github.com/deepthi-ck/JS-testing-missing-metric](https://github.com/deepthi-ck/JS-testing-missing-metric)
 
-Repository and application identity: **JS-Testing**.
+Repository and application identity: **JS-testing-missing-metric**. Application code is unchanged from JS-Testing except for this metric-catalog omission.
 
 This is a real application (users, projects, tasks, HTTP Basic, RBAC, reporting helpers, background notification queue). It is not a folder of metric-name stubs. Confidence Scores are **not** hard-coded. PASS/FAIL is decided only by Testable after you connect this repository.
 
 ## Architecture
 
 ```
-JS-Testing/
+JS-testing-missing-metric/
 ├── package.json / package-lock.json / .nvmrc
 ├── src/
 │   ├── app.js / server.js
@@ -94,7 +94,7 @@ set JS_TESTING_DEMO_PASSWORD=
 
 Leave it empty unless you are running a private local demo. `.env` is gitignored.
 
-## 103 metrics and tools
+## 99 metrics and tools
 
 - Metrics: [docs/metric-coverage.md](docs/metric-coverage.md)
 - Tools: [docs/tool-coverage.md](docs/tool-coverage.md)
@@ -135,7 +135,7 @@ See [docs/confidence-engine-coverage.md](docs/confidence-engine-coverage.md).
 
 See [docs/testable-execution.md](docs/testable-execution.md).
 
-1. Connect [https://github.com/deepthi-ck/JS-Testing](https://github.com/deepthi-ck/JS-Testing) in Testable.
+1. Connect [https://github.com/deepthi-ck/JS-testing-missing-metric](https://github.com/deepthi-ck/JS-testing-missing-metric) in Testable.
 2. Select JavaScript and run the pipeline.
 3. Inspect [https://staging-frontend.testable.cloud/confidence-engine](https://staging-frontend.testable.cloud/confidence-engine).
 

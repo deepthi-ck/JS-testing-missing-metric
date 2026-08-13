@@ -1,5 +1,5 @@
 {
-  "count": 103,
+  "count": 99,
   "metrics": [
     {
       "l2": "Structural Analysis",
@@ -314,42 +314,6 @@
       "l5": "Sensitive Information Tracking",
       "js": "eslint-plugin-security",
       "js2": "N/A",
-      "emitted": "No"
-    },
-    {
-      "l2": "Security White-box Testing",
-      "l3": "Static Vulnerabilities (SAST)",
-      "l4": "Authentication & Authorization Weakness Detection",
-      "l5": "Access Control Verification",
-      "js": "eslint-plugin-security",
-      "js2": "N/A",
-      "emitted": "No"
-    },
-    {
-      "l2": "Security White-box Testing",
-      "l3": "Static Vulnerabilities (SAST)",
-      "l4": "Dependency & Library Vulnerability Detection",
-      "l5": "Supply Chain Security",
-      "js": "eslint-plugin-security",
-      "js2": "N/A",
-      "emitted": "No"
-    },
-    {
-      "l2": "Security White-box Testing",
-      "l3": "Static Vulnerabilities (SAST)",
-      "l4": "Compliance & Security Standard Validation",
-      "l5": "Regulatory Alignment",
-      "js": "eslint-plugin-security",
-      "js2": "N/A",
-      "emitted": "No"
-    },
-    {
-      "l2": "Security White-box Testing",
-      "l3": "Static Vulnerabilities (SAST)",
-      "l4": "Security Vulnerability Detection",
-      "l5": "Exploit Surface Identification",
-      "js": "eslint-plugin-security",
-      "js2": "security-eslint",
       "emitted": "No"
     },
     {
@@ -928,5 +892,11 @@
       "js2": "",
       "emitted": "No"
     }
+  ],
+  "omitted": [
+    "Access Control Verification",
+    "Exploit Surface Identification",
+    "Regulatory Alignment",
+    "Supply Chain Security"
   ]
 }

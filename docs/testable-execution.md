@@ -3,7 +3,7 @@
 ```text
 GitHub Repository
         ↓
-https://github.com/deepthi-ck/JS-Testing
+https://github.com/deepthi-ck/JS-testing-missing-metric
         ↓
 Connect Repository in Testable
         ↓
@@ -18,7 +18,7 @@ eslint-plugin-security, npm ls, npm audit + npm ls, nyc + mocha,
 nyc, ESLint eslint-scope + nyc, StrykerJS + Mocha, diff-cover,
 pydriller, Checkov, Gitleaks)
         ↓
-103 Metric Analysis
+99 Metric Analysis (White Box mapping; 4 SAST metrics omitted)
         ↓
 Performance Analysis
         ↓
