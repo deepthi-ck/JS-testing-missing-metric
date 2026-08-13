@@ -1,0 +1,7 @@
+title = "JS-Testing secret scan allowlist"
+[allowlist]
+description = "No production secrets are stored in this repository"
+paths = [
+  '''(.*?)(docs/)''',
+]
+regexes = []

@@ -1,0 +1,6 @@
+compact: true
+framework:
+  - terraform
+directory: infrastructure/terraform
+download-external-modules: false
+skip-check: []

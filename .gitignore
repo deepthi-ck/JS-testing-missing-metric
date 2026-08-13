@@ -1,0 +1,12 @@
+node_modules/
+coverage/
+.nyc_output/
+.env
+.env.*
+!.env.example
+*.log
+quality/reports/**
+!quality/reports/.gitkeep
+frontend/node_modules/
+frontend/build/**
+!frontend/build/.gitkeep

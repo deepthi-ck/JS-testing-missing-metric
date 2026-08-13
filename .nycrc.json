@@ -1,0 +1,5 @@
+{
+  "check-coverage": false,
+  "include": ["src/**/*.js"],
+  "exclude": ["src/compat/**"]
+}

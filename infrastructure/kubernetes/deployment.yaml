@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: jstesting
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: jstesting
+  template:
+    metadata:
+      labels:
+        app: jstesting
+    spec:
+      containers:
+        - name: api
+          image: jstesting:local
+          ports:
+            - containerPort: 3000
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            runAsNonRoot: true

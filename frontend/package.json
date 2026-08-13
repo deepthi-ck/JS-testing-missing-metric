@@ -1,0 +1,7 @@
+{
+  "name": "js-testing-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal UI bundle surface for Testable bundle-size analysis",
+  "main": "src/index.js"
+}
